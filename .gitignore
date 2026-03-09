@@ -110,6 +110,12 @@ ENV/
 env.bak/
 venv.bak/
 
+# Local outputs
+results/
+checkpoints/
+*.pth
+*.pt
+
 # Spyder project settings
 .spyderproject
 .spyproject
